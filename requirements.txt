@@ -1,0 +1,24 @@
+# Python 3.9. Versions of the environment in which the DCA models were trained.
+torch==1.9.1
+torchvision==0.10.1
+numpy==1.26.4
+hydra-core==1.3.2
+omegaconf==2.3.0
+sacrebleu==1.5.1
+
+# preprocessing
+sacremoses==0.0.35
+subword-nmt==0.3.8
+
+# imported by the DCA code, which only logs to it with the learned fusions (not used here)
+wandb==0.22.0
+
+# METEOR; vizseq needs jinja2 < 3.1
+vizseq==0.1.15
+jinja2==3.0.3
+nltk==3.6.4
+
+# image features and attention maps
+timm==0.4.12
+matplotlib==3.9.4
+pillow==11.3.0
